@@ -1,4 +1,4 @@
-![gif_0](Untitled-2.jpg)
+![gif_0](52526872.jpeg)
 # ESP32 Video Stream Encode
 
 An ESP-IDF application component that receives a continuous stream of raw monochrome display frames over HTTP and renders them across two 128×64 SSD1306 OLED displays.
