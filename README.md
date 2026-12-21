@@ -9,6 +9,8 @@ Each 2048-byte frame is split into two 1024-byte halves:
 
 This creates a combined 256×64 pixel display surface when both panels are arranged side by side.
 
+[gif_1](8c8373d3-d160-4703-845e-6ac8856cecfe.gif)
+
 ## Features
 
 - Streams raw frames from an HTTP endpoint
